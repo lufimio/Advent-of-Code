@@ -362,5 +362,4 @@ while True:
 
     if not map.update_cycles():
         break
-print(map)
 print(map.get_print_time())
